@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <script>
+        main();
+        function main()
+        {
+            console.log(sumOfEvenDigits(1234));
+        }
+        function sumOfEvenDigits(num)
+        {
+         //   if(num==0) return num;
+          //  if((num%10)%2==0)
+         //   return num%10+sumOfEvenDigits(Math.trunc(num/10))
+        //else
+         //   return sumOfEvenDigits(Math.trunc(num/10));
+        if(num==0)return sum;
+        let rem=num%10;
+        if(rem%2==0)
+        {
+            sum+=rem;
+            return sumOfEvenDigits(Math.trunc(num/10),sum);
+        }
+    
+        }
+     </script>
+</head>
+<body>
+    
+</body>
+</html>
